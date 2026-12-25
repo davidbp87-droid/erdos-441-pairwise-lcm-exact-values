@@ -15,5 +15,6 @@
   authorized the work and did not personally check the computation.
 - **Peer review:** not peer reviewed.
 - **Proposed repository:** `erdos-441-pairwise-lcm-exact-values`
-  (publication pending)
 - **Date:** 2026-12-25
+
+Package: https://github.com/davidbp87-droid/erdos-441-pairwise-lcm-exact-values
