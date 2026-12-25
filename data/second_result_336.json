@@ -1,0 +1,32 @@
+{
+ "N": 336,
+ "status": 0,
+ "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "time": 2.11,
+ "rows": 12271,
+ "vars": 168,
+ "obj": 21,
+ "set": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  12,
+  14,
+  15,
+  16,
+  18,
+  21,
+  24,
+  30,
+  36,
+  42,
+  48
+ ]
+}

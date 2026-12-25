@@ -1,0 +1,125 @@
+1011 conflicts 499661 minimal 16661 div 2152 gen 0.97
+Running HiGHS 1.2.0 [date: 2021-07-09, git hash: n/a]
+Copyright (c) 2022 ERGO-Code under MIT licence terms
+Presolving model
+18644 rows, 1010 cols, 37288 nonzeros
+4017 rows, 1010 cols, 48094 nonzeros
+4016 rows, 937 cols, 46998 nonzeros
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   4016 rows
+   937 cols (937 binary, 0 integer, 0 implied int., 0 continuous)
+   46998 nonzeros
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+     Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -818            inf                  inf        0      0      0         0    13.8s
+ R       0       0         0   0.00%   -150.5          -5              2910.00%        0      0      0      1047    14.3s
+         0       0         0   0.00%   -124            -5              2380.00%      351      5      0      1235    19.5s
+ C       0       0         0   0.00%   -119.0909091    -7              1601.30%      513      7      0      1300    21.1s
+         0       0         0   0.00%   -99.25438596    -7              1317.92%     3594     78      0      1978    26.3s
+         0       0         0   0.00%   -94.44816054    -7              1249.26%     5325    128      0      2703    31.3s
+ L       0       0         0   0.00%   -94.080044      -34              176.71%     4857    135      0      2848    43.1s
+
+33.4% inactive integer columns, restarting
+Model after restart has 2824 rows, 624 cols (624 bin., 0 int., 0 impl., 0 cont.), and 54962 nonzeros
+
+         0       0         0   0.00%   -93.8753811     -34              176.10%      106      0      0      5494    82.3s
+
+13.3% inactive integer columns, restarting
+Model after restart has 2665 rows, 541 cols (541 bin., 0 int., 0 impl., 0 cont.), and 11102 nonzeros
+
+         0       0         0   0.00%   -74.4           -34              118.82%       35      0      0      6192    83.5s
+         0       0         0   0.00%   -74.2           -34              118.24%       35     23      0      6406    83.6s
+
+51.6% inactive integer columns, restarting
+Model after restart has 1365 rows, 262 cols (262 bin., 0 int., 0 impl., 0 cont.), and 7771 nonzeros
+
+         0       0         0   0.00%   -42.66666667    -34               25.49%        2      0      0      7196    86.1s
+
+11.5% inactive integer columns, restarting
+Model after restart has 1230 rows, 231 cols (231 bin., 0 int., 0 impl., 0 cont.), and 5798 nonzeros
+
+         0       0         0   0.00%   -40.5           -34               19.12%        0      0      0      7398    86.7s
+         0       0         0   0.00%   -40.25          -34               18.38%        0      0     14      7460    86.7s
+
+Solving report
+  Status            Optimal
+  Primal bound      -34
+  Dual bound        -34
+  Gap               0%
+  Solution status   feasible
+                    -34 (objective)
+                    0 (bound viol.)
+                    2.70894418009e-14 (int. viol.)
+                    0 (row viol.)
+  Timing            86.78 (total)
+                    53.66 (presolve)
+                    0.00 (postsolve)
+  Nodes             1
+  LP iterations     7570 (total)
+                    0 (strong br.)
+                    2316 (separation)
+                    3031 (heuristics)
+RESULT {"N": 1011, "status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "obj": 34, "set": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 46], "time": 87.78, "minimal_conflicts": 16661, "total_conflicts": 499661}
+1012 conflicts 500650 minimal 16661 div 2155 gen 0.79
+Running HiGHS 1.2.0 [date: 2021-07-09, git hash: n/a]
+Copyright (c) 2022 ERGO-Code under MIT licence terms
+Presolving model
+18647 rows, 1011 cols, 37294 nonzeros
+4027 rows, 1011 cols, 48528 nonzeros
+4026 rows, 938 cols, 47359 nonzeros
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   4026 rows
+   938 cols (938 binary, 0 integer, 0 implied int., 0 continuous)
+   47359 nonzeros
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+     Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -819            inf                  inf        0      0      0         0    10.0s
+ R       0       0         0   0.00%   -153.5          -4              3737.50%        0      0      0      1077    10.3s
+ C       0       0         0   0.00%   -116.5833333    -17              585.78%      362     12      0      1396    14.3s
+         0       0         0   0.00%   -102.3636364    -17              502.14%     2979     49      0      1935    19.4s
+         0       0         0   0.00%   -90.44573914    -17              432.03%     5257    114      0      3262    24.7s
+ L       0       0         0   0.00%   -90.30010331    -35              158.00%     4772    117      0      3408    26.8s
+
+25.4% inactive integer columns, restarting
+Model after restart has 3041 rows, 699 cols (699 bin., 0 int., 0 impl., 0 cont.), and 42601 nonzeros
+
+         0       0         0   0.00%   -89.84243398    -35              156.69%       88      0      0      5649    42.6s
+
+12.4% inactive integer columns, restarting
+Model after restart has 2783 rows, 612 cols (612 bin., 0 int., 0 impl., 0 cont.), and 14434 nonzeros
+
+         0       0         0   0.00%   -77.04577883    -35              120.13%       36      0      0      6371    45.5s
+         0       0         0   0.00%   -76.68698061    -35              119.11%       36     33      0      6665    45.7s
+
+57.2% inactive integer columns, restarting
+Model after restart has 917 rows, 262 cols (262 bin., 0 int., 0 impl., 0 cont.), and 28490 nonzeros
+
+         0       0         0   0.00%   -38             -35                8.57%        2      0      0      7246    52.9s
+
+Solving report
+  Status            Optimal
+  Primal bound      -35
+  Dual bound        -35
+  Gap               0%
+  Solution status   feasible
+                    -35 (objective)
+                    0 (bound viol.)
+                    0 (int. viol.)
+                    0 (row viol.)
+  Timing            52.91 (total)
+                    33.03 (presolve)
+                    0.00 (postsolve)
+  Nodes             1
+  LP iterations     7621 (total)
+                    0 (strong br.)
+                    2652 (separation)
+                    2501 (heuristics)
+RESULT {"N": 1012, "status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "obj": 35, "set": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46], "time": 53.73, "minimal_conflicts": 16661, "total_conflicts": 500650}
